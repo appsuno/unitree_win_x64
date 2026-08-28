@@ -1,0 +1,21 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/unitree/cyclonedds/build/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/compat/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/tools/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/tools/_confgen/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/tools/idlpp/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/tools/idlc/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/tools/ddsperf/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/ddsrt/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/idl/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/security/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/security/api/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/security/core/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/src/core/cmake_install.cmake",
+		"C:/unitree/cyclonedds/build/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

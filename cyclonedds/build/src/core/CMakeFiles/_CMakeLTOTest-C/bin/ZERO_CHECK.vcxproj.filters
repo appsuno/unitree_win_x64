@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\build\src\core\CMakeFiles\_CMakeLTOTest-C\bin\CMakeFiles\b335ffac586683d1564a02d4b4520907\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{4A972519-8624-330E-8032-2703115F8185}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

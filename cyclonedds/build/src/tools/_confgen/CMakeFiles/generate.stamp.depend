@@ -1,0 +1,14 @@
+# CMake generation dependency list for this directory.
+C:/unitree/cyclonedds/cmake/Modules/HashUtilities.cmake
+C:/unitree/cyclonedds/src/core/ddsi/defconfig.c
+C:/unitree/cyclonedds/src/tools/_confgen/../../core/ddsi/include/dds/ddsi/ddsi_cfgelems.h
+C:/unitree/cyclonedds/src/tools/_confgen/../../core/ddsi/include/dds/ddsi/ddsi_cfgunits.h
+C:/unitree/cyclonedds/src/tools/_confgen/../../core/ddsi/include/dds/ddsi/ddsi_config.h
+C:/unitree/cyclonedds/src/tools/_confgen/../../core/ddsi/src/ddsi_config.c
+C:/unitree/cyclonedds/src/tools/_confgen/CMakeLists.txt
+C:/unitree/cyclonedds/src/tools/_confgen/_confgen.c
+C:/unitree/cyclonedds/src/tools/_confgen/_confgen.h
+C:/unitree/cyclonedds/src/tools/_confgen/generate_defconfig.c
+C:/unitree/cyclonedds/src/tools/_confgen/generate_md.c
+C:/unitree/cyclonedds/src/tools/_confgen/generate_rnc.c
+C:/unitree/cyclonedds/src/tools/_confgen/generate_xsd.c

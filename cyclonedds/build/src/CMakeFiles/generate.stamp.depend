@@ -1,0 +1,7 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindOpenSSL.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.4/Modules/SelectLibraryConfigurations.cmake
+C:/unitree/cyclonedds/cmake/Modules/FindOpenSSL.cmake
+C:/unitree/cyclonedds/src/CMakeLists.txt

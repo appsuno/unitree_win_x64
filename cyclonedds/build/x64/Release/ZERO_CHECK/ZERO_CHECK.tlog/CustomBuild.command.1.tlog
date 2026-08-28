@@ -1,0 +1,10 @@
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\E79F8DC733BE04F961672470CFDB538D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/unitree/cyclonedds/build/CycloneDDS.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

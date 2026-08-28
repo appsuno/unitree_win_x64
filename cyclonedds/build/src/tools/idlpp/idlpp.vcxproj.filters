@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\directive.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\eval.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\expand.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\mbchar.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\support.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlpp\src\system.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlpp\src\mcpp_lib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlpp\src\mcpp_out.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\src\tools\idlpp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\unitree\cyclonedds\src\tools\idlpp\src\internal.H" />
+    <None Include="C:\unitree\cyclonedds\src\tools\idlpp\src\system.H" />
+    <None Include="C:\unitree\cyclonedds\build\src\tools\idlpp\src\configed.H" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{EA561A6C-49AA-3DF9-B2E5-E27D5CBD8140}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4439D20F-BFD7-3C65-ABA3-1B459FB7D6BD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

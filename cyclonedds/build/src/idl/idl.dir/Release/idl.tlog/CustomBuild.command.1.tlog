@@ -1,0 +1,60 @@
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\96571FAE2C5E53FFB088F8E1B43E087C\MISC.H.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DNAMESPACE=idl -DINPUT_FILE="C:/unitree/cyclonedds/src/ddsrt/include/dds/ddsrt/misc.h" -DOUTPUT_DIRECTORY="C:/unitree/cyclonedds/build/src/idl" -DOUTPUT_FILE="C:/unitree/cyclonedds/build/src/idl/include/idl/misc.h" -P C:/unitree/cyclonedds/src/ddsrt/rename.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\96571FAE2C5E53FFB088F8E1B43E087C\ATTRIBUTES.H.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DNAMESPACE=idl -DINPUT_FILE="C:/unitree/cyclonedds/src/ddsrt/include/dds/ddsrt/attributes.h" -DOUTPUT_DIRECTORY="C:/unitree/cyclonedds/build/src/idl" -DOUTPUT_FILE="C:/unitree/cyclonedds/build/src/idl/include/idl/attributes.h" -P C:/unitree/cyclonedds/src/ddsrt/rename.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\96571FAE2C5E53FFB088F8E1B43E087C\ENDIAN.H.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DNAMESPACE=idl -DINPUT_FILE="C:/unitree/cyclonedds/src/ddsrt/include/dds/ddsrt/endian.h" -DOUTPUT_DIRECTORY="C:/unitree/cyclonedds/build/src/idl" -DOUTPUT_FILE="C:/unitree/cyclonedds/build/src/idl/include/idl/endian.h" -P C:/unitree/cyclonedds/src/ddsrt/rename.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\96571FAE2C5E53FFB088F8E1B43E087C\MD5.H.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DNAMESPACE=idl -DINPUT_FILE="C:/unitree/cyclonedds/src/ddsrt/include/dds/ddsrt/md5.h" -DOUTPUT_DIRECTORY="C:/unitree/cyclonedds/build/src/idl" -DOUTPUT_FILE="C:/unitree/cyclonedds/build/src/idl/include/idl/md5.h" -P C:/unitree/cyclonedds/src/ddsrt/rename.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\UNITREE\CYCLONEDDS\BUILD\CMAKEFILES\8C7F889DA30C83BDEF0E8B379E0B65EE\MD5.C.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -DNAMESPACE=idl -DINPUT_FILE="C:/unitree/cyclonedds/src/ddsrt/src/md5.c" -DOUTPUT_DIRECTORY="C:/unitree/cyclonedds/build/src/idl" -DOUTPUT_FILE="C:/unitree/cyclonedds/build/src/idl/src/md5.c" -P C:/unitree/cyclonedds/src/ddsrt/rename.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\UNITREE\CYCLONEDDS\SRC\IDL\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/idl/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

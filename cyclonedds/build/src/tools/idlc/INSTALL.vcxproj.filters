@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\build\CMakeFiles\68052bee8d894dc20b2a8252cf7e98bc\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E38CE67C-D40A-3387-9BC5-86F702BFD31D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

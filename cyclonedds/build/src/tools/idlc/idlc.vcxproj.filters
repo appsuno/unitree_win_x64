@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\idlc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\plugin.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\options.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\generator.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\descriptor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\types.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\tools\idlc\src\descriptor_type_meta.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\src\descriptor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\src\generator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\src\options.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\src\plugin.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\include\idlc\generator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\tools\idlc\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\tools\idlc\src\descriptor_type_meta.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\dds.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_error.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_impl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_listener.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_qos.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_qosdefs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_status.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_statistics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_rhc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_internal_api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_opcodes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_data_allocator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_loan_api.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\core\include\dds\export.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\src\tools\idlc\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="C:\unitree\cyclonedds\build\compat\compat.dir\$(Configuration)\getopt.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{EA561A6C-49AA-3DF9-B2E5-E27D5CBD8140}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{B949A645-BAFA-3237-9213-65B19E63FB34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4439D20F-BFD7-3C65-ABA3-1B459FB7D6BD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+C:/unitree/cyclonedds/cmake/Modules/Generate.cmake
+C:/unitree/cyclonedds/src/tools/idlc/CMakeLists.txt
+C:/unitree/cyclonedds/src/tools/idlc/src/config.h.in

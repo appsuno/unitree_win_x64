@@ -1,0 +1,761 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{7278AF09-7F30-3E8D-9985-0CAFAADC8991}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ddsc</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\unitree\cyclonedds\build\bin\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ddsc.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ddsc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\unitree\cyclonedds\build\bin\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ddsc.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ddsc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\unitree\cyclonedds\build\bin\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ddsc.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ddsc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\unitree\cyclonedds\build\bin\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ddsc.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ddsc</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_WIN32_WINNT=0x0601;CMAKE_INTDIR="Debug";ddsc_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"Debug\";ddsc_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/unitree/cyclonedds/build/lib/ddsc.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/unitree/cyclonedds/build/bin/ddsc.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.10</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="Release";ddsc_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"Release\";ddsc_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/unitree/cyclonedds/build/lib/ddsc.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/unitree/cyclonedds/build/bin/ddsc.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.10</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="MinSizeRel";ddsc_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"MinSizeRel\";ddsc_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/unitree/cyclonedds/build/lib/ddsc.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/unitree/cyclonedds/build/bin/ddsc.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.10</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="RelWithDebInfo";ddsc_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"RelWithDebInfo\";ddsc_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\src\security\api\include;C:\unitree\cyclonedds\build\src\security\api\include;C:\unitree\cyclonedds\src\security\api\..\..\core\ddsi\include;C:\unitree\cyclonedds\src\core\ddsi\include;C:\unitree\cyclonedds\build\src\core;C:\unitree\cyclonedds\build\src\core\include;C:\unitree\cyclonedds\src\core\ddsc\include;C:\unitree\cyclonedds\src\core\ddsc\src;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;C:\unitree\cyclonedds\src\security\core\include;C:\unitree\cyclonedds\src\security\core\..\api\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>dbghelp.lib;ws2_32.lib;iphlpapi.lib;bcrypt.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/unitree/cyclonedds/build/lib/ddsc.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/unitree/cyclonedds/build/bin/ddsc.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+      <Version>0.10</Version>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\src\core\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/unitree/cyclonedds/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\CMakeLists-C.txt.in;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\foo.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\main.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\core\ddsc\CMakeLists.txt;C:\unitree\cyclonedds\src\core\ddsi\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\unitree\cyclonedds\build\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/unitree/cyclonedds/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\CMakeLists-C.txt.in;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\foo.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\main.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\core\ddsc\CMakeLists.txt;C:\unitree\cyclonedds\src\core\ddsi\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\unitree\cyclonedds\build\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/unitree/cyclonedds/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\CMakeLists-C.txt.in;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\foo.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\main.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\core\ddsc\CMakeLists.txt;C:\unitree\cyclonedds\src\core\ddsi\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\unitree\cyclonedds\build\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/unitree/cyclonedds/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\CMakeLists-C.txt.in;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\foo.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIPOSupported\main.c;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\core\ddsc\CMakeLists.txt;C:\unitree\cyclonedds\src\core\ddsi\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\unitree\cyclonedds\build\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_eth.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_ssl.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_tcp.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_tran.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_udp.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_raweth.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_vnet.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_ipaddr.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_mcgroup.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_security_util.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_security_omg.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_portmapping.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_handshake.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_serdata.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_serdata_default.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_serdata_pserop.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_serdata_plist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_sertype.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_sertype_default.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_sertype_pserop.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_sertype_plist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_sertopic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_statistics.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_iid.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_tkmap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_vendor.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_threadmon.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_rhc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_pmd.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_entity_index.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_deadline.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_deliver_locally.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_plist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_cdrstream.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_config.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_time.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_ownip.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_acknack.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_list_genptr.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_wraddrset.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_typelib.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_entity.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_entity_match.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_participant.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_proxy_participant.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_topic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_endpoint.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_proxy_endpoint.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_addrset.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_bitset_inlines.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_bswap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_ddsi_discovery.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_debmon.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_gc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_init.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_lat_estim.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_lease.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_misc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_pcap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_qosmatch.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_radmin.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_receive.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_sockwaitset.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_thread.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_transmit.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_inverse_uint32_set.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_whc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_xevent.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_xmsg.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\q_freelist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\sysdeps.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_lifespan.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_xt_typeinfo.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_xt_typelookup.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_xt_typemap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_typelookup.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_typewrap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_typebuilder.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_security_msg.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\src\ddsi_security_exchange.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsi\defconfig.c" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_ssl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_tcp.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_tran.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_udp.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_raweth.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_vnet.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_ipaddr.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_locator.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_mcgroup.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_plist_generic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_security_util.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_security_omg.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_portmapping.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_handshake.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_serdata.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_sertype.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_serdata_default.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_serdata_pserop.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_serdata_plist.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_sertopic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_statistics.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_iid.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_tkmap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_vendor.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_threadmon.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_builtin_topic_if.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_rhc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_guid.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_keyhash.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_entity_index.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_deadline.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_deliver_locally.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_domaingv.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_plist.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_xqos.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_cdrstream.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_time.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_ownip.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_cfgunits.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_cfgelems.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_config.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_config_impl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_acknack.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_list_tmpl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_list_genptr.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_wraddrset.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_typelib.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_entity.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_entity_match.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_participant.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_proxy_participant.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_topic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_endpoint.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_proxy_endpoint.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_addrset.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_bitset.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_bswap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_ddsi_discovery.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_debmon.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_feature_check.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_freelist.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_gc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_hbcontrol.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_lat_estim.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_lease.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_log.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_misc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_pcap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_protocol.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_qosmatch.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_radmin.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_receive.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_rtps.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_sockwaitset.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_thread.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_transmit.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_inverse_uint32_set.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_unused.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_whc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_xevent.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\q_xmsg.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\sysdeps.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_lifespan.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_xt_typeinfo.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_xt_typelookup.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_xt_typemap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_typelookup.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_typewrap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_typebuilder.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_security_msg.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsi\include\dds\ddsi\ddsi_security_exchange.h" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_alloc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_builtin.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_coherent.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_participant.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_reader.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_writer.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_init.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_publisher.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_rhc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_rhc_default.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_domain.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_instance.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_qos.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_handles.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_entity.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_matched.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_querycond.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_topic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_listener.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_read.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_waitset.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_readcond.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_guardcond.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_statistics.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_subscriber.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_write.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_whc.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_whc_builtintopic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_serdata_builtintopic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_sertype_builtintopic.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_data_allocator.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds_loan.c" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__alloc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__builtin.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__domain.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__handles.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__entity.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__init.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__listener.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__participant.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__publisher.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__qos.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__querycond.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__readcond.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__guardcond.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__reader.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__rhc_default.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__statistics.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__subscriber.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__topic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__types.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__write.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__writer.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__whc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__whc_builtintopic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__serdata_builtintopic.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__get_status.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\src\dds__data_allocator.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\dds.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_error.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_impl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_listener.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_qos.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_qosdefs.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_public_status.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_statistics.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_rhc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_internal_api.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_opcodes.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_data_allocator.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\core\ddsc\include\dds\ddsc\dds_loan_api.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\core\include\dds\export.h" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\dds_security_serialize.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\dds_security_utils.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\dds_security_plugins.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\shared_secret.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\dds_security_fsm.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\security\core\src\dds_security_timed_cb.c" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_fsm.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_plugins.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_serialize.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_timed_cb.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_types.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\dds_security_utils.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\security\core\include\dds\security\core\shared_secret.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\config.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\avl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\fibheap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\hopscotch.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\log.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\retcode.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\attributes.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\endian.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\arch.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\misc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\mh3.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\io.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\process.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sched.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtod.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtol.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\countargs.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\static_assert.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\circlist.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\arm.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\gcc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\msvc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\sun.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\dynlib.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\environ.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\heap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\ifaddrs.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\md5.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\netstat.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\string.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets_priv.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\threads_priv.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\cdtors.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\random.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\align.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\filesystem\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sync\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\features.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\version.h" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\atomics.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\avl.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\bswap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\io.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\log.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\retcode.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtod.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtol.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\mh3.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/environ.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\expand_vars.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\fibheap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\hopscotch.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\circlist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/threads.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\string.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\md5.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\xmlparser.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/ifaddrs.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\cdtors.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/random.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/time.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs\windows\ifaddrs.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/ifaddrs/windows/ifaddrs.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\socket.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\gethostname.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\heap\posix\heap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\dynlib\windows\dynlib.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ\windows\environ.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/environ/windows/environ.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\filesystem\windows\filesystem.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\netstat\windows\netstat.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\process\windows\process.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random\windows\random.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/random/windows/random.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\rusage\windows\rusage.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sync\windows\sync.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads\windows\threads.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/threads/windows/threads.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time\windows\time.c">
+      <ObjectFileName>$(IntDir)__/ddsrt/src/time/windows/time.c.obj</ObjectFileName>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\unitree\cyclonedds\build\ZERO_CHECK.vcxproj">
+      <Project>{5723DBA6-FEA4-31A0-A7CD-2C8FFDBA6E7D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\unitree\cyclonedds\build\src\tools\_confgen\_confgen.vcxproj">
+      <Project>{F54F5C5B-F287-3695-ACC8-2A17A94F7F28}</Project>
+      <Name>_confgen</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

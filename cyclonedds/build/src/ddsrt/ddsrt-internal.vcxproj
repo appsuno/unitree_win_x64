@@ -1,0 +1,427 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{1F4B9626-FB89-3FF2-9B69-65DF23D80F62}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ddsrt-internal</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\unitree\cyclonedds\build\lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ddsrt-internal.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ddsrt-internal</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\unitree\cyclonedds\build\lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ddsrt-internal.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ddsrt-internal</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\unitree\cyclonedds\build\lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ddsrt-internal.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ddsrt-internal</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\unitree\cyclonedds\build\lib\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ddsrt-internal.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ddsrt-internal</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;_WIN32_WINNT=0x0601;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>5286;5287;4319</DisableSpecificWarnings>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;_WIN32_WINNT=0x0601;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\unitree\cyclonedds\build\src\ddsrt\ddsrt-internal\include;C:\unitree\cyclonedds\src\ddsrt\include;C:\unitree\cyclonedds\src\ddsrt\src;C:\unitree\cyclonedds\build\src\ddsrt\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\src\ddsrt\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/unitree/cyclonedds/src/ddsrt/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/ddsrt/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\ddsrt\include\dds\config.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\features.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\version.h.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\unitree\cyclonedds\build\src\ddsrt\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/unitree/cyclonedds/src/ddsrt/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/ddsrt/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\ddsrt\include\dds\config.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\features.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\version.h.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\unitree\cyclonedds\build\src\ddsrt\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/unitree/cyclonedds/src/ddsrt/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/ddsrt/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\ddsrt\include\dds\config.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\features.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\version.h.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\unitree\cyclonedds\build\src\ddsrt\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/unitree/cyclonedds/src/ddsrt/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/unitree/cyclonedds -BC:/unitree/cyclonedds/build --check-stamp-file C:/unitree/cyclonedds/build/src/ddsrt/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckIncludeFileCXX.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckLibraryExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckSymbolExists.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\FindThreads.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\GenerateExportHeader.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\Internal\CheckCommon.cmake;C:\Program Files\CMake\share\cmake-4.4\Modules\exportheader.cmake.in;C:\unitree\cyclonedds\cmake\Modules\GenerateExportHeader.cmake;C:\unitree\cyclonedds\src\ddsrt\include\dds\config.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\features.h.in;C:\unitree\cyclonedds\src\ddsrt\include\dds\version.h.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\unitree\cyclonedds\build\src\ddsrt\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\config.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\avl.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\fibheap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\hopscotch.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\log.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\retcode.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\attributes.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\endian.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\arch.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\misc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\mh3.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\io.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\process.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sched.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtod.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtol.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\countargs.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\static_assert.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\circlist.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\arm.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\gcc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\msvc.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\sun.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\dynlib.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\environ.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\heap.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\ifaddrs.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\md5.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\netstat.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\string.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets_priv.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\threads_priv.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\cdtors.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\random.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\align.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\filesystem\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sync\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types\windows.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\features.h" />
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\version.h" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\atomics.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\avl.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\bswap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\io.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\log.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\retcode.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtod.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtol.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\mh3.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ.c">
+      <ObjectFileName>$(IntDir)src/environ.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\expand_vars.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\fibheap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\hopscotch.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\circlist.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads.c">
+      <ObjectFileName>$(IntDir)src/threads.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\string.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\md5.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\xmlparser.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs.c">
+      <ObjectFileName>$(IntDir)src/ifaddrs.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\cdtors.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random.c">
+      <ObjectFileName>$(IntDir)src/random.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time.c">
+      <ObjectFileName>$(IntDir)src/time.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs\windows\ifaddrs.c">
+      <ObjectFileName>$(IntDir)src/ifaddrs/windows/ifaddrs.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\socket.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\gethostname.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\heap\posix\heap.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\dynlib\windows\dynlib.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ\windows\environ.c">
+      <ObjectFileName>$(IntDir)src/environ/windows/environ.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\filesystem\windows\filesystem.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\netstat\windows\netstat.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\process\windows\process.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random\windows\random.c">
+      <ObjectFileName>$(IntDir)src/random/windows/random.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\rusage\windows\rusage.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sync\windows\sync.c" />
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads\windows\threads.c">
+      <ObjectFileName>$(IntDir)src/threads/windows/threads.c.obj</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time\windows\time.c">
+      <ObjectFileName>$(IntDir)src/time/windows/time.c.obj</ObjectFileName>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\unitree\cyclonedds\build\ZERO_CHECK.vcxproj">
+      <Project>{5723DBA6-FEA4-31A0-A7CD-2C8FFDBA6E7D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

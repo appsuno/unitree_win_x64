@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Solution>
+	<Configurations>
+		<BuildType Name="Debug"/>
+		<BuildType Name="Release"/>
+		<BuildType Name="MinSizeRel"/>
+		<BuildType Name="RelWithDebInfo"/>
+		<Platform Name="x64"/>
+	</Configurations>
+	<Project Path="ALL_BUILD.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="78f61751-3546-3f53-a5e7-496c0c91dd04" DefaultStartup="true">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="compat/compat.vcxproj"/>
+		<BuildDependency Project="src/core/ddsc.vcxproj"/>
+		<BuildDependency Project="src/ddsrt/ddsrt-internal.vcxproj"/>
+		<BuildDependency Project="src/idl/idl.vcxproj"/>
+		<BuildDependency Project="src/tools/idlc/idlc.vcxproj"/>
+		<BuildDependency Project="src/tools/idlpp/idlpp.vcxproj"/>
+	</Project>
+	<Project Path="INSTALL.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="eeceeb8f-7905-31be-aa9c-926501eff0a3">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="PACKAGE.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f80ece82-1fb3-3202-bfcc-8cb932ccb630">
+		<BuildDependency Project="ALL_BUILD.vcxproj"/>
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<Build Solution="Debug|*" Project="false"/>
+		<Build Solution="Release|*" Project="false"/>
+		<Build Solution="MinSizeRel|*" Project="false"/>
+		<Build Solution="RelWithDebInfo|*" Project="false"/>
+	</Project>
+	<Project Path="ZERO_CHECK.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="5723dba6-fea4-31a0-a7cd-2c8ffdba6e7d"/>
+	<Project Path="src/tools/_confgen/_confgen.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f54f5c5b-f287-3695-acc8-2a17a94f7f28">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="compat/compat.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="8389103f-d0be-3840-9524-9089472c9603">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="src/core/ddsc.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="7278af09-7f30-3e8d-9985-0cafaadc8991">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="src/tools/_confgen/_confgen.vcxproj"/>
+	</Project>
+	<Project Path="src/ddsrt/ddsrt-internal.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="1f4b9626-fb89-3ff2-9b69-65df23d80f62">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="src/idl/idl.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="f2f1a1c3-12a5-37cd-af34-3de6133e3acf">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+	<Project Path="src/tools/idlc/idlc.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="21de527e-686d-3a48-9947-6f85cbdd2431">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+		<BuildDependency Project="compat/compat.vcxproj"/>
+		<BuildDependency Project="src/core/ddsc.vcxproj"/>
+		<BuildDependency Project="src/idl/idl.vcxproj"/>
+		<BuildDependency Project="src/tools/idlpp/idlpp.vcxproj"/>
+	</Project>
+	<Project Path="src/tools/idlpp/idlpp.vcxproj" Type="8bc9ceb8-8b4a-11d0-8d11-00a0c91bc942" Id="dcc0db92-7742-35d4-b8c5-21837d431766">
+		<BuildDependency Project="ZERO_CHECK.vcxproj"/>
+	</Project>
+</Solution>

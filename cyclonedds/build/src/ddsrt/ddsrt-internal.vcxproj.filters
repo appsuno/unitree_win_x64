@@ -1,0 +1,267 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\atomics.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\avl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\bswap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\io.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\log.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\retcode.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtod.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\strtol.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\mh3.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\expand_vars.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\fibheap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\hopscotch.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\circlist.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\string.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\md5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\xmlparser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\cdtors.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\ifaddrs\windows\ifaddrs.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\socket.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets\windows\gethostname.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\heap\posix\heap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\dynlib\windows\dynlib.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\environ\windows\environ.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\filesystem\windows\filesystem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\netstat\windows\netstat.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\process\windows\process.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\random\windows\random.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\rusage\windows\rusage.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\sync\windows\sync.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\threads\windows\threads.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\unitree\cyclonedds\src\ddsrt\src\time\windows\time.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\avl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\fibheap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\hopscotch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\log.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\retcode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\attributes.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\endian.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\arch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\misc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\mh3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\io.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\process.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sched.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtod.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\strtol.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\countargs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\static_assert.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\circlist.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\arm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\gcc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\msvc.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\atomics\sun.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\dynlib.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\environ.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\heap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\ifaddrs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\md5.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\netstat.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\string.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\sockets_priv.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\src\threads_priv.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\cdtors.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\random.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\align.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sockets\windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\filesystem\windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\sync\windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\threads\windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\src\ddsrt\include\dds\ddsrt\types\windows.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\features.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\unitree\cyclonedds\build\src\ddsrt\include\dds\version.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\unitree\cyclonedds\src\ddsrt\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{EA561A6C-49AA-3DF9-B2E5-E27D5CBD8140}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4439D20F-BFD7-3C65-ABA3-1B459FB7D6BD}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
